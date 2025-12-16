@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Login Application</string>
+
+
+    <string name="username_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="login_button">LOG IN</string>
+
+
+    <string name="welcome_message">Bonjour</string>
+    <string name="options_title">Choisissez vos options :</string>
+    <string name="option_a">Option A (50 DH)</string>
+    <string name="option_b">Option B (30 DH)</string>
+    <string name="option_c">Option C (20 DH)</string>
+    <string name="total_label">Total : 0 DH</string>
+</resources>
